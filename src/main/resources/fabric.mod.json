@@ -1,0 +1,25 @@
+{
+	"schemaVersion": 1,
+	"id": "customfov",
+	"version": "${version}",
+	"name": "CustomFov",
+	"description": "This mod allows you to set exact FOV with the command /fov <value>",
+	"authors": [
+		"custybeam"
+	],
+	"contact": {},
+	"license": "CC0-1.0",
+	"icon": "assets/customfov/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.custybeam.customfov.CustomFovClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.16.5",
+		"java": ">=8",
+		"fabric": "*"
+	}
+}
